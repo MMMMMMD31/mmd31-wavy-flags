@@ -57,7 +57,8 @@
     "1900264200201": "ACS Minerul Lupeni",
     "1900264200202": "CS Progresul Spartac",
     "1900264200203": "CS Sporting Liești",
-    "1900264200204": "CSM Corona Brașov"
+    "1900264200204": "CSM Corona Brașov",
+    "1900264200145": "CSM Olimpia Satu Mare"
   },
   "date": "2026-10-24",
   "base": "Official 2026/27 D2 and Romanian Cup group phase",
@@ -1201,6 +1202,25 @@
         96
       ],
       "output": "docs/europe-d2-cups-2026-27/v1/1900264100202.png"
+    },
+    {
+      "id": 1900264200145,
+      "country": "RO",
+      "name": "CSM Olimpia Satu Mare",
+      "status": "SOURCE_IDENTIFIED",
+      "candidate": "Olimpia Satu Mare",
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a3/CSM_Satu_Mare_%28football%29_logo.png/250px-CSM_Satu_Mare_%28football%29_logo.png",
+      "provider": {
+        "provider": "Wikipedia infobox (en)",
+        "sourcePage": "https://en.wikipedia.org/wiki/CSM_Olimpia_Satu_Mare_(football)",
+        "alt": ""
+      },
+      "sha256": "07618982befca00e7d6fc0a6e99c5f8b98c2c308447cb10b3552ce5f276545af",
+      "dimensions": [
+        120,
+        96
+      ],
+      "output": "docs/europe-d2-cups-2026-27/v1/1900264200145.png"
     }
   ],
   "federationLogos": [
